@@ -1,6 +1,7 @@
 import type { ComponentType } from 'react';
 
 import { IAmRichScreen } from './01-i-am-rich/IAmRichScreen';
+import { MiCardScreen } from './02-micard/MiCardScreen';
 
 type Lab = {
   id: number;
@@ -11,7 +12,7 @@ type Lab = {
 
 export const labs: Lab[] = [
   { id: 1, name: 'I Am Rich', topic: 'Màn hình đầu tiên', screen: IAmRichScreen },
-  { id: 2, name: 'MiCard', topic: 'Danh thiếp cá nhân' },
+  { id: 2, name: 'MiCard', topic: 'Danh thiếp cá nhân', screen: MiCardScreen },
   { id: 3, name: 'Dicee', topic: 'Gieo xúc xắc' },
   { id: 4, name: 'Magic 8 Ball', topic: 'Câu trả lời ngẫu nhiên' },
   { id: 5, name: 'Xylophone', topic: 'Chơi các nốt nhạc' },

@@ -18,7 +18,7 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | Lab | Tên bài | Mã nguồn | Video demo |
 | --- | --- | --- | --- |
 | 01 | I Am Rich | [Thư mục Lab 1](labs/01-i-am-rich/) | Chưa quay |
-| 02 | MiCard | Chưa triển khai | — |
+| 02 | MiCard | [Thư mục Lab 2](labs/02-micard/) | Chưa quay |
 | 03 | Dicee | Chưa triển khai | — |
 | 04 | Magic 8 Ball | Chưa triển khai | — |
 | 05 | Xylophone | Chưa triển khai | — |
@@ -28,6 +28,8 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 09 | Clima | Chưa triển khai | — |
 
 Để quay Lab 1, mở app, chọn **I Am Rich**, giữ màn hình viên đá quý vài giây rồi nhấn **Danh sách bài** để trở về menu.
+
+Để quay Lab 2, chọn **MiCard**, hiển thị danh thiếp với tên, vai trò, điện thoại và email mẫu rồi trở về danh sách bài.
 
 ## Kiểm tra mã nguồn
 
