@@ -6,6 +6,7 @@ import { DiceeScreen } from './03-dicee/DiceeScreen';
 import { MagicEightBallScreen } from './04-magic-8-ball/MagicEightBallScreen';
 import { XylophoneScreen } from './05-xylophone/XylophoneScreen';
 import { QuizzlerScreen } from './06-quizzler/QuizzlerScreen';
+import { DestiniScreen } from './07-destini/DestiniScreen';
 
 type Lab = {
   id: number;
@@ -21,7 +22,7 @@ export const labs: Lab[] = [
   { id: 4, name: 'Magic 8 Ball', topic: 'Câu trả lời ngẫu nhiên', screen: MagicEightBallScreen },
   { id: 5, name: 'Xylophone', topic: 'Chơi các nốt nhạc', screen: XylophoneScreen },
   { id: 6, name: 'Quizzler', topic: 'Câu đố đúng sai', screen: QuizzlerScreen },
-  { id: 7, name: 'Destini', topic: 'Câu chuyện theo lựa chọn' },
+  { id: 7, name: 'Destini', topic: 'Câu chuyện theo lựa chọn', screen: DestiniScreen },
   { id: 8, name: 'BMI Calculator', topic: 'Tính chỉ số BMI' },
   { id: 9, name: 'Clima', topic: 'Xem thời tiết' },
 ];

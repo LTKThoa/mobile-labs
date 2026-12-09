@@ -23,7 +23,7 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 04 | Magic 8 Ball | [Thư mục Lab 4](labs/04-magic-8-ball/) | Chưa quay |
 | 05 | Xylophone | [Thư mục Lab 5](labs/05-xylophone/) | Chưa quay |
 | 06 | Quizzler | [Thư mục Lab 6](labs/06-quizzler/) | Chưa quay |
-| 07 | Destini | Chưa triển khai | — |
+| 07 | Destini | [Thư mục Lab 7](labs/07-destini/) | Chưa quay |
 | 08 | BMI Calculator | Chưa triển khai | — |
 | 09 | Clima | Chưa triển khai | — |
 
