@@ -3,6 +3,7 @@ import type { ComponentType } from 'react';
 import { IAmRichScreen } from './01-i-am-rich/IAmRichScreen';
 import { MiCardScreen } from './02-micard/MiCardScreen';
 import { DiceeScreen } from './03-dicee/DiceeScreen';
+import { MagicEightBallScreen } from './04-magic-8-ball/MagicEightBallScreen';
 
 type Lab = {
   id: number;
@@ -15,7 +16,7 @@ export const labs: Lab[] = [
   { id: 1, name: 'I Am Rich', topic: 'Màn hình đầu tiên', screen: IAmRichScreen },
   { id: 2, name: 'MiCard', topic: 'Danh thiếp cá nhân', screen: MiCardScreen },
   { id: 3, name: 'Dicee', topic: 'Gieo xúc xắc', screen: DiceeScreen },
-  { id: 4, name: 'Magic 8 Ball', topic: 'Câu trả lời ngẫu nhiên' },
+  { id: 4, name: 'Magic 8 Ball', topic: 'Câu trả lời ngẫu nhiên', screen: MagicEightBallScreen },
   { id: 5, name: 'Xylophone', topic: 'Chơi các nốt nhạc' },
   { id: 6, name: 'Quizzler', topic: 'Câu đố đúng sai' },
   { id: 7, name: 'Destini', topic: 'Câu chuyện theo lựa chọn' },

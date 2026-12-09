@@ -20,7 +20,7 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 01 | I Am Rich | [Thư mục Lab 1](labs/01-i-am-rich/) | Chưa quay |
 | 02 | MiCard | [Thư mục Lab 2](labs/02-micard/) | Chưa quay |
 | 03 | Dicee | [Thư mục Lab 3](labs/03-dicee/) | Chưa quay |
-| 04 | Magic 8 Ball | Chưa triển khai | — |
+| 04 | Magic 8 Ball | [Thư mục Lab 4](labs/04-magic-8-ball/) | Chưa quay |
 | 05 | Xylophone | Chưa triển khai | — |
 | 06 | Quizzler | Chưa triển khai | — |
 | 07 | Destini | Chưa triển khai | — |
