@@ -27,19 +27,9 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 08 | BMI Calculator | Chưa triển khai | — |
 | 09 | Clima | Chưa triển khai | — |
 
-## Mô tả bài thực hành
+Để quay Lab 1, mở app, chọn **I Am Rich**, giữ màn hình viên đá quý vài giây rồi nhấn **Danh sách bài** để trở về menu.
 
-### Lab 1 – I Am Rich
-
-- **Mục tiêu:** Làm quen với cách tạo và định kiểu một màn hình tĩnh trong React Native.
-- **Nội dung:** Màn hình hiển thị tiêu đề “I Am Rich” và hình viên đá quý ở giữa. Viên đá được tạo bằng các thành phần `View` xếp cạnh nhau và xoay 45 độ. Bài sử dụng `Text` để hiển thị tiêu đề và `StyleSheet` để định kiểu, căn giữa các thành phần.
-- **Demo:** Trong Expo Go, chọn **I Am Rich**, giữ màn hình vài giây rồi nhấn **Danh sách bài** để quay lại menu.
-
-### Lab 2 – MiCard
-
-- **Mục tiêu:** Thực hành bố cục bằng Flexbox và kết hợp các thành phần React Native để tạo danh thiếp cá nhân.
-- **Nội dung:** Danh thiếp hiển thị ảnh đại diện dạng chữ cái, tên, vai trò, số điện thoại và email mẫu. Bài sử dụng `View` để nhóm các phần trên danh thiếp, `Text` để hiển thị thông tin, và `ScrollView` để nội dung có thể cuộn khi cần.
-- **Demo:** Trong Expo Go, chọn **MiCard**, hiển thị danh thiếp và các thông tin liên hệ mẫu rồi nhấn **Danh sách bài**.
+Để quay Lab 2, chọn **MiCard**, hiển thị danh thiếp với tên, vai trò, điện thoại và email mẫu rồi trở về danh sách bài.
 
 ## Kiểm tra mã nguồn
 
