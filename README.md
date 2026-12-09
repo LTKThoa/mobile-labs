@@ -24,7 +24,7 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 05 | Xylophone | [Thư mục Lab 5](labs/05-xylophone/) | Chưa quay |
 | 06 | Quizzler | [Thư mục Lab 6](labs/06-quizzler/) | Chưa quay |
 | 07 | Destini | [Thư mục Lab 7](labs/07-destini/) | Chưa quay |
-| 08 | BMI Calculator | Chưa triển khai | — |
+| 08 | BMI Calculator | [Thư mục Lab 8](labs/08-bmi-calculator/) | Chưa quay |
 | 09 | Clima | Chưa triển khai | — |
 
 Để quay Lab 1, mở app, chọn **I Am Rich**, giữ màn hình viên đá quý vài giây rồi nhấn **Danh sách bài** để trở về menu.
