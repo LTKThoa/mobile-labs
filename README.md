@@ -1,7 +1,5 @@
 # Mobile Labs
 
-Bộ bài thực hành React Native và TypeScript. Mở danh sách bài trong cùng một app Expo.
-
 ## Chạy bằng Expo Go
 
 Dùng Node.js 22 LTS (từ 22.13) và Expo Go hỗ trợ SDK 58. Kết nối điện thoại và máy tính vào cùng mạng Wi-Fi.
@@ -10,8 +8,6 @@ Dùng Node.js 22 LTS (từ 22.13) và Expo Go hỗ trợ SDK 58. Kết nối đi
 npm install
 npm start
 ```
-
-Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng nội bộ chặn kết nối giữa hai thiết bị, thử `npm start -- --tunnel`.
 
 ## Danh sách nộp bài
 
@@ -27,9 +23,6 @@ Quét mã QR bằng Expo Go trên Android hoặc Camera trên iOS. Nếu mạng 
 | 08 | BMI Calculator | [Thư mục Lab 8](labs/08-bmi-calculator/) | [Video demo Lab 8](https://drive.google.com/file/d/1zpXM35eKPP7wfTaGzVDH8IWaaggzGJFd/view?usp=drive_link) |
 | 09 | Clima | [Thư mục Lab 9](labs/09-clima/) | [Video demo Lab 9](https://drive.google.com/file/d/1OeyYqN9lhIhI6wapAq1j0Faor9F9vrAP/view?usp=drive_link) |
 
-Để quay Lab 1, mở app, chọn **I Am Rich**, giữ màn hình viên đá quý vài giây rồi nhấn **Danh sách bài** để trở về menu.
-
-Để quay Lab 2, chọn **MiCard**, hiển thị danh thiếp với tên, vai trò, điện thoại và email mẫu rồi trở về danh sách bài.
 
 ## Kiểm tra mã nguồn
 
