@@ -1,0 +1,20 @@
+import type { ComponentType } from 'react';
+
+type Lab = {
+  id: number;
+  name: string;
+  topic: string;
+  screen?: ComponentType;
+};
+
+export const labs: Lab[] = [
+  { id: 1, name: 'I Am Rich', topic: 'Màn hình đầu tiên' },
+  { id: 2, name: 'MiCard', topic: 'Danh thiếp cá nhân' },
+  { id: 3, name: 'Dicee', topic: 'Gieo xúc xắc' },
+  { id: 4, name: 'Magic 8 Ball', topic: 'Câu trả lời ngẫu nhiên' },
+  { id: 5, name: 'Xylophone', topic: 'Chơi các nốt nhạc' },
+  { id: 6, name: 'Quizzler', topic: 'Câu đố đúng sai' },
+  { id: 7, name: 'Destini', topic: 'Câu chuyện theo lựa chọn' },
+  { id: 8, name: 'BMI Calculator', topic: 'Tính chỉ số BMI' },
+  { id: 9, name: 'Clima', topic: 'Xem thời tiết' },
+];
